@@ -4,3 +4,37 @@
 - Gonzalo Machado Salazar.
 
 - Adrián Martínez Jiménez.
+
+# Análisis de emociones App
+## Propuesta de proyecto
+
+### 1. Motivación del proyecto
+
+Mediante el uso de la cámara del teléfono móvil o a través de archivos de video se pueden obtener datos de cómo ha transcurrido la conversación. Estos pueden ser mostrados al usuario para multitud de usos.Una parte esencial de los seres humanos son las emociones. La manera en que percibimos a otras personas se ve reflejado en nuestras acciones y en nuestro estado de ánimo, haciéndose patente en los músculos faciales , de los cuales según cuales se contraigan o no podemos estar representando una emoción u otra.
+No obstante es importante tomar en consideración que cuando hablamos de emociones, debemos tener en cuenta que es complejo hablar de ellas solo desde la perspectiva de la expresión facial, ya que esta no necesariamente refleja la “verdad emocional”, nos podemos autoengañar y simular expresiones faciales y  por tanto fingir emociones, recordando que hay múltiples factores y condicionantes que modulan estas expresiones.
+
+Nos podemos encontrar multitud de situaciones donde se necesita de un análisis emocional de una conversación, de las expresiones de una persona que esté a punto de cometer un delito , o del éxito que está teniendo un programa televisivo o una película sobre los espectadores,así como otras interacciones del día a día. Gracias a las tecnologías en reconocimiento facial y la potencia de los dispositivos móviles, es posible realizar estos análisis de una manera sencilla. La aplicación de estas tecnologías puede extenderse desde una simple ponencia en un aula de clases a una entrevista de trabajo, a incluso aprender de nuestras emociones para en un futuro humanizar a los robots y que puedan comprender expresiones faciales no verbales como por ejemplo una sonrisa. 
+
+### 2. Descripción
+
+El desarrollo consistirá en una aplicación Android que conectará con un servicio REST de reconocimiento de emociones para el procesamiento de las imágenes. Posteriormente se plantea desarrollar una aplicación móvil que, mediante una API de reconocimiento facial, permita identificar y analizar en tiempo real, el estado de ánimo y nivel de atención de las personas presentes a través de un video o cámara del móvil.
+
+#### a. Funcionalidades
+
+-        Grabado de video para su posterior procesamiento:
+		La aplicación Android deberá activar la cámara del dispositivo android en el que se encuentre y procederá a realizar una grabación de la situación que el usuario quiera analizar. Es de destacar  que a medida que el video sea de mayor tiempo de duración más costoso en tiempo y recursos será, dado que el procesado se realizará sobre cada uno de los frames en que se subdivide el video.
+
+-        Búsqueda de video en memoria para procesamiento:
+		La aplicación permitirá cargar videos almacenados en el móvil que hayan sido grabados previamente.
+		
+-        Reconocimiento de personas presentes en el video.
+		La aplicación reconocerá los rostros de las personas en el video señalandolos con un recuadro.
+
+-        Análisis de atención.
+		La aplicación detectará si el ángulo de las miradas corresponde con la el foco de atención del momento. 
+
+-        Análisis de emociones.
+		La aplicación detectará las emociones básicas en el rostro de las personas.
+
+-        Reporte final con estadísticas.
+		La aplicación generará un reporte final englobando la información captada de las diferentes personas.
