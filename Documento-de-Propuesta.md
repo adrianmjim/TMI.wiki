@@ -57,3 +57,13 @@ Consideramos que debido a la falta de precisión de las tecnologías existentes 
 La API es capaz de detectar una o varias caras en una imagen y los señala con rectángulos el lugar donde se encuentran las caras, adicionalmente puede detectar características faciales como: edad, emoción, sexo, postura, sonrisa utilizando un conjunto de 27 puntos de referencia para cada cara de la imagen.
 
 Las emociones a detectar por la aplicación serán ira, desprecio, disgusto, miedo, felicidad, neutral, tristeza o sorpresa. Se entiende que estas emociones pueden compartirse entre culturas y a nivel universal con expresiones faciales determinadas.
+
+### 3. Planificación
+
+#### a. Hitos
+
+- Hito 1: Propuesta de Proyecto.
+      Lluvia de ideas para posibles proyectos.
+      Investigación de proyectos similares existentes.
+      Investigación de tecnologías a utilizar. 
+      Análisis de las diferentes APIs de reconocimiento de imágenes
