@@ -21,20 +21,38 @@ El desarrollo consistirá en una aplicación Android que conectará con un servi
 
 #### a. Funcionalidades
 
--        Grabado de video para su posterior procesamiento:
+- Grabado de video para su posterior procesamiento:
 		La aplicación Android deberá activar la cámara del dispositivo android en el que se encuentre y procederá a realizar una grabación de la situación que el usuario quiera analizar. Es de destacar  que a medida que el video sea de mayor tiempo de duración más costoso en tiempo y recursos será, dado que el procesado se realizará sobre cada uno de los frames en que se subdivide el video.
 
--        Búsqueda de video en memoria para procesamiento:
+- Búsqueda de video en memoria para procesamiento:
 		La aplicación permitirá cargar videos almacenados en el móvil que hayan sido grabados previamente.
 		
--        Reconocimiento de personas presentes en el video.
+- Reconocimiento de personas presentes en el video.
 		La aplicación reconocerá los rostros de las personas en el video señalandolos con un recuadro.
 
--        Análisis de atención.
+- Análisis de atención.
 		La aplicación detectará si el ángulo de las miradas corresponde con la el foco de atención del momento. 
 
--        Análisis de emociones.
+- Análisis de emociones.
 		La aplicación detectará las emociones básicas en el rostro de las personas.
 
--        Reporte final con estadísticas.
+- Reporte final con estadísticas.
 		La aplicación generará un reporte final englobando la información captada de las diferentes personas.
+
+#### b. Tecnologías
+
+- Android Studio como IDE
+- Android Jetpack para la construcción de la aplicación y su arquitectura
+- Retrofit como client REST
+Después del periodo de análisis llevado a cabo a las diferentes opciones que aporta el mercado:
+- Amazon Rekognition API https://aws.amazon.com/es/rekognition/
+- Face++ Recognition SDK https://www.faceplusplus.com/face-landmark-sdk/
+- Google Cloud Vision https://cloud.google.com/vision/?hl=es
+- Microsoft Emotion API https://azure.microsoft.com/es-es/services/cognitive-services/face/
+- Facial Emotion Detection https://www.paralleldots.com/facial-emotion
+
+Consideramos que debido a la falta de precisión de las tecnologías existentes y a nuestros limitados recursos la mejor opción para abordar el proyecto es la de Microsoft Emotion API. Nuestro proyecto se verá limitado por nuestros recursos y la potencia de esta API. Por lo que se plantea un desarrollo sencillo y muy acotado pero eficaz. Pudiéndose ampliar progresivamente su dificultad y envergadura según avance el proyecto.	
+
+La API es capaz de detectar una o varias caras en una imagen y los señala con rectángulos el lugar donde se encuentran las caras, adicionalmente puede detectar características faciales como: edad, emoción, sexo, postura, sonrisa utilizando un conjunto de 27 puntos de referencia para cada cara de la imagen.
+
+Las emociones a detectar por la aplicación serán ira, desprecio, disgusto, miedo, felicidad, neutral, tristeza o sorpresa. Se entiende que estas emociones pueden compartirse entre culturas y a nivel universal con expresiones faciales determinadas.
