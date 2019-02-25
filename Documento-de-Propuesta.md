@@ -63,7 +63,7 @@ Las emociones a detectar por la aplicación serán ira, desprecio, disgusto, mie
 #### a. Hitos
 
 - Hito 1: Propuesta de Proyecto.
-      -- Lluvia de ideas para posibles proyectos.
-      -- Investigación de proyectos similares existentes.
-      -- Investigación de tecnologías a utilizar. 
-      -- Análisis de las diferentes APIs de reconocimiento de imágenes
+      * Lluvia de ideas para posibles proyectos.
+      * Investigación de proyectos similares existentes.
+      * Investigación de tecnologías a utilizar. 
+      * Análisis de las diferentes APIs de reconocimiento de imágenes
