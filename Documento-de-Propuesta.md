@@ -73,7 +73,14 @@ Las emociones a detectar por la aplicación serán ira, desprecio, disgusto, mie
     * Pruebas iniciales de reconocimiento.
     * Diseño de reporte final. 
 
-#### b. Riesgos
+#### b. Fecha de actividades
+![](http://i65.tinypic.com/2qb65vp.png)
+
+***
+
+![](http://i67.tinypic.com/fkctjo.png)
+
+#### c. Riesgos
 
 A continuación aparecen citados y explicados los riesgos que hemos tomado en cuenta a la hora de realizar este proyecto. Para facilitar su entendimiento las siguientes tablas ordenan de menor a mayor el criterio seguido para evaluar dichos riesgos.
 
