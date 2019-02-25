@@ -67,3 +67,79 @@ Las emociones a detectar por la aplicación serán ira, desprecio, disgusto, mie
     * Investigación de proyectos similares existentes.
     * Investigación de tecnologías a utilizar. 
     * Análisis de las diferentes APIs de reconocimiento de imágenes
+- Hito 2: Desarrollo de Fase 1 – Prototipo y Presentación.
+    * Diseño e implementación de la aplicación Android.
+    * Integración de la API con la aplicación.
+    * Pruebas iniciales de reconocimiento.
+    * Diseño de reporte final. 
+
+#### b. Riesgos
+
+A continuación aparecen citados y explicados los riesgos que hemos tomado en cuenta a la hora de realizar este proyecto. Para facilitar su entendimiento las siguientes tablas ordenan de menor a mayor el criterio seguido para evaluar dichos riesgos.
+
+1-Catástrofe Natural
+a-Probabilidad: Muy bajo.
+b-Consecuencias: Catastróficas, produciéndose la cancelación del proyecto por un tiempo indefinido.
+
+2-Accidente/Baja personal
+a-Probabilidad: Baja.
+b-Consecuencias: Seria, se produciría un cambio en la planificación temporal interna.
+3-Cambios en el proyecto/requisitos
+a-Probabilidad: Media.
+b-Consecuencias: Menor, se produciría un reajuste de la planificación.
+
+4-Modificación del alcance del proyecto
+a-Probabilidad: Baja.
+b-Consecuencias: Crítica, conllevaría empezar casi desde 0 la gestión del proyecto y su desarrollo.
+
+5-Alcance del proyecto poco claro
+a-Probabilidad: Baja.
+b-Consecuencias: Seria, implicaría cambios serios en la gestión del proyecto y su desarrollo.
+
+6-Pérdida de datos
+a-Probabilidad: Baja.
+b-Consecuencias: Catastrófica, conllevaría empezar el proyecto de 0.
+
+7-Planificación no ajustada a la realidad
+a-Probabilidad: Baja.
+b-Consecuencias: Seria, cambio en la planificación y costes del proyecto.
+
+8-Mala comunicación de equipo de proyecto
+a-Probabilidad: Baja.
+b-Consecuencias: Seria, pérdida de datos, retrasos, etc.
+
+9-Falta de compromiso del personal
+a-Probabilidad: Muy baja.
+b-Consecuencias: Seria, cambios en planificación, retrasos.
+	
+
+10-Documentación del proceso desactualizada
+a-Probabilidad: Alta.
+b-Consecuencias: Menor, rehacer algo ya hecho, retraso mínimo.
+
+
+11-Aumento de presupuesto
+a-Probabilidad: Media.
+b-Consecuencias: Seria, el equipo de desarrollo dispone de recursos limitados.
+
+
+12-Baja cualificación, preparación personal
+a-Probabilidad: Muy baja.
+b-Consecuencias: Seria, implicaría cambiar la gestión del proyecto o invertir tiempo en controlar ese entorno.
+
+### 4. Referencias
+
+Amazon Rekognition API
+https://aws.amazon.com/es/rekognition/
+
+Face++ API
+https://www.faceplusplus.com/
+
+Facial Emotion Detection
+https://www.paralleldots.com/facial-emotion
+
+Google Cloud Vision
+https://cloud.google.com/vision/?hl=es
+
+Microsoft Emotion API
+https://azure.microsoft.com/es-es/services/cognitive-services/face/
