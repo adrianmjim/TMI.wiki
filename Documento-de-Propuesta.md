@@ -17,7 +17,7 @@ Nos podemos encontrar multitud de situaciones donde se necesita de un análisis 
 
 ### 2. Descripción
 
-El desarrollo consistirá en una aplicación Android que conectará con un servicio REST de reconocimiento de emociones para el procesamiento de las imágenes. Posteriormente se plantea desarrollar una aplicación móvil que, mediante una API de reconocimiento facial, permita identificar y analizar en tiempo real, el estado de ánimo y nivel de atención de las personas presentes a través de un video o cámara del móvil.
+El desarrollo consistirá en una aplicación Android que conectará con un servicio REST de reconocimiento de emociones para el procesamiento de las imágenes. Mediante una API de reconocimiento facial, la aplicación permitirá identificar y analizar en tiempo real, el estado de ánimo y nivel de atención de las personas presentes a través de un video o cámara del móvil.
 
 #### a. Funcionalidades
 
