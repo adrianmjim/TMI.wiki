@@ -44,6 +44,7 @@ El desarrollo consistirá en una aplicación Android que conectará con un servi
 - Android Studio como IDE
 - Android Jetpack para la construcción de la aplicación y su arquitectura
 - Retrofit como client REST
+
 Después del periodo de análisis llevado a cabo a las diferentes opciones que aporta el mercado:
 - Amazon Rekognition API https://aws.amazon.com/es/rekognition/
 - Face++ Recognition SDK https://www.faceplusplus.com/face-landmark-sdk/
