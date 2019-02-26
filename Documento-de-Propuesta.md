@@ -85,8 +85,8 @@ Las emociones a detectar por la aplicación serán ira, desprecio, disgusto, mie
 A continuación aparecen citados y explicados los riesgos que hemos tomado en cuenta a la hora de realizar este proyecto. Para facilitar su entendimiento las siguientes tablas ordenan de menor a mayor el criterio seguido para evaluar dichos riesgos.
 
 1-Catástrofe Natural
-a-Probabilidad: Muy bajo.
-b-Consecuencias: Catastróficas, produciéndose la cancelación del proyecto por un tiempo indefinido.
+- a-Probabilidad: Muy bajo.
+- b-Consecuencias: Catastróficas, produciéndose la cancelación del proyecto por un tiempo indefinido.
 
 2-Accidente/Baja personal
 a-Probabilidad: Baja.
@@ -117,8 +117,8 @@ a-Probabilidad: Baja.
 b-Consecuencias: Seria, pérdida de datos, retrasos, etc.
 
 9-Falta de compromiso del personal
-a-Probabilidad: Muy baja.
-b-Consecuencias: Seria, cambios en planificación, retrasos.
+- a-Probabilidad: Muy baja.
+- b-Consecuencias: Seria, cambios en planificación, retrasos.
 	
 
 10-Documentación del proceso desactualizada
