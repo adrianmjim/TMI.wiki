@@ -89,32 +89,32 @@ A continuación aparecen citados y explicados los riesgos que hemos tomado en cu
 - b-Consecuencias: Catastróficas, produciéndose la cancelación del proyecto por un tiempo indefinido.
 
 2-Accidente/Baja personal
-a-Probabilidad: Baja.
-b-Consecuencias: Seria, se produciría un cambio en la planificación temporal interna.
+- a-Probabilidad: Baja.
+- b-Consecuencias: Seria, se produciría un cambio en la planificación temporal interna.
 
 3-Cambios en el proyecto/requisitos
-a-Probabilidad: Media.
-b-Consecuencias: Menor, se produciría un reajuste de la planificación.
+- a-Probabilidad: Media.
+- b-Consecuencias: Menor, se produciría un reajuste de la planificación.
 
 4-Modificación del alcance del proyecto
-a-Probabilidad: Baja.
-b-Consecuencias: Crítica, conllevaría empezar casi desde 0 la gestión del proyecto y su desarrollo.
+- a-Probabilidad: Baja.
+- b-Consecuencias: Crítica, conllevaría empezar casi desde 0 la gestión del proyecto y su desarrollo.
 
 5-Alcance del proyecto poco claro
-a-Probabilidad: Baja.
-b-Consecuencias: Seria, implicaría cambios serios en la gestión del proyecto y su desarrollo.
+- a-Probabilidad: Baja.
+- b-Consecuencias: Seria, implicaría cambios serios en la gestión del proyecto y su desarrollo.
 
 6-Pérdida de datos
-a-Probabilidad: Baja.
-b-Consecuencias: Catastrófica, conllevaría empezar el proyecto de 0.
+- a-Probabilidad: Baja.
+- b-Consecuencias: Catastrófica, conllevaría empezar el proyecto de 0.
 
 7-Planificación no ajustada a la realidad
-a-Probabilidad: Baja.
-b-Consecuencias: Seria, cambio en la planificación y costes del proyecto.
+- a-Probabilidad: Baja.
+- b-Consecuencias: Seria, cambio en la planificación y costes del proyecto.
 
 8-Mala comunicación de equipo de proyecto
-a-Probabilidad: Baja.
-b-Consecuencias: Seria, pérdida de datos, retrasos, etc.
+- a-Probabilidad: Baja.
+- b-Consecuencias: Seria, pérdida de datos, retrasos, etc.
 
 9-Falta de compromiso del personal
 - a-Probabilidad: Muy baja.
@@ -122,18 +122,18 @@ b-Consecuencias: Seria, pérdida de datos, retrasos, etc.
 	
 
 10-Documentación del proceso desactualizada
-a-Probabilidad: Alta.
-b-Consecuencias: Menor, rehacer algo ya hecho, retraso mínimo.
+- a-Probabilidad: Alta.
+- b-Consecuencias: Menor, rehacer algo ya hecho, retraso mínimo.
 
 
 11-Aumento de presupuesto
-a-Probabilidad: Media.
-b-Consecuencias: Seria, el equipo de desarrollo dispone de recursos limitados.
+- a-Probabilidad: Media.
+- b-Consecuencias: Seria, el equipo de desarrollo dispone de recursos limitados.
 
 
 12-Baja cualificación, preparación personal
-a-Probabilidad: Muy baja.
-b-Consecuencias: Seria, implicaría cambiar la gestión del proyecto o invertir tiempo en controlar ese entorno.
+- a-Probabilidad: Muy baja.
+- b-Consecuencias: Seria, implicaría cambiar la gestión del proyecto o invertir tiempo en controlar ese entorno.
 
 ### 4. Referencias
 
