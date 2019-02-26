@@ -91,6 +91,7 @@ b-Consecuencias: Catastróficas, produciéndose la cancelación del proyecto por
 2-Accidente/Baja personal
 a-Probabilidad: Baja.
 b-Consecuencias: Seria, se produciría un cambio en la planificación temporal interna.
+
 3-Cambios en el proyecto/requisitos
 a-Probabilidad: Media.
 b-Consecuencias: Menor, se produciría un reajuste de la planificación.
