@@ -20,6 +20,10 @@ Para el uso de imagenes utiliza Glide, una librería para el manejo de imagenes 
 
 Para mostrar las diferentes gráficas se utiliza MPAndroidChart, una librería que permite crear y personalizar diferentes tipos de gráficas con las que se muestrán los resultados del análisis de imagenes.
 
+ 
+Para inyectar vistas y recursos se utiliza ButterKnife, libreria que permite operar con las vistas de una manera mas rápida y sencilla.
+ 
+
 Para el análisis de cada imagen se utiliza la API de [SkyBiometry](https://skybiometry.com/documentation/) que utiliza diferentes algoritmos para la detección de rostros y emociones.
  
 Por último se utiliza un mecanismo llamado _Interceptors_, que permite monitorear, reescribir y reintentar llamadas en tiempo de ejecución.
