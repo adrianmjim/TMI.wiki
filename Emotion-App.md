@@ -56,4 +56,5 @@ En este apartado se listan las actividades, fragmentos y modelos utilizados en l
 
 # Pruebas
 
-![Pantalla de Inicio/Login](https://i.ibb.co/d6pxTnJ/Screenshot-1557695035.png) Login
+
+
