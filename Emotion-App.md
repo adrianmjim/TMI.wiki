@@ -9,7 +9,7 @@ En este apartado se listan las tecnologías utilizadas en la aplicación.
 Emotion app está desarrollada en el lenguaje nativo de Android (Java) y su arquitectura se basa en el patrón Modelo–Vista–Modelo de Vista (_model–view–viewmodel_, MVVM por sus siglas en inglés). Adicional a este patrón se emplea el uso de LiveData, un componente de Android que facilita el manejo de los objetos y permite "observar" cualquier cambio que sufran los mismos sin crear dependencia entre ellos.
   
 
-Para controlar los usuarios e incio de sesión utiliza Google SignIn, que permite un rápido y seguro sistema de registro con una cuenta de Google existente.
+Para controlar los usuarios e incio de sesión utiliza [Google SignIn](https://developers.google.com/identity/sign-in/android/), que permite un rápido y seguro sistema de registro con una cuenta de Google existente.
   
 
 Para el manejo de los datos en tiempo real, utiliza RxJava y RxAndroid, ya que permite crear y actuar sobre los flujos de datos, simplificando la programación asíncrona, la creación de hilos y los problemas de concurrencia.
