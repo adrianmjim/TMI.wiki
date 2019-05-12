@@ -50,13 +50,16 @@ En este apartado se listan las actividades, fragmentos y modelos utilizados en l
 
 * Reconocimiento de personas presentes en el video.
 
-* Análisis de atención.
+* Análisis de atención. (Fallo al implementar)
 
-* Análisis de emociones.
+* Análisis de emociones: Entre ellas podemos destacar felicidad, tristeza, molestia, sorpresa, disgusto, susto y neutral.
 
 * Información de cada frame analizado.
 
-* Reporte final con estadísticas. 
+* Reporte final con estadísticas: Se presentan diferentes gráficas que muestran al usuario:
+    - Sentimiento mas alto por cada frame seleccionado.
+    - Mayor cantidad de caras con un determinado sentimiento por cada frame seleccionado.
+
 
 # Pruebas
 
