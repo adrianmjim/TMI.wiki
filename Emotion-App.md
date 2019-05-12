@@ -37,3 +37,19 @@ En este apartado se listan las actividades, fragmentos y modelos utilizados en l
 4. **Model:** Modelo donde se encuentran todas las entidades, peticiones y computos realizados por la aplicación.
 
 # Funcionalidades
+
+* Grabado de video para su posterior procesamiento.
+
+* Búsqueda de video en memoria para procesamiento.
+
+* Selección de segundos entre frames a analizar.
+
+* Reconocimiento de personas presentes en el video.
+
+* Análisis de atención.
+
+* Análisis de emociones.
+
+* Información de cada frame analizado.
+
+* Reporte final con estadísticas. 
