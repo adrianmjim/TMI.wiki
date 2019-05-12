@@ -53,3 +53,7 @@ En este apartado se listan las actividades, fragmentos y modelos utilizados en l
 * Información de cada frame analizado.
 
 * Reporte final con estadísticas. 
+
+# Pruebas
+
+![Pantalla de Inicio/Login](https://i.ibb.co/d6pxTnJ/Screenshot-1557695035.png) Login
