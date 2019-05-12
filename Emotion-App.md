@@ -61,7 +61,10 @@ En este apartado se listan las actividades, fragmentos y modelos utilizados en l
     - Mayor cantidad de caras con un determinado sentimiento por cada frame seleccionado.
 
 
-# Pruebas
+# Instalación
+ 
+* Se puede clonar este repositorio con el comando `git clone https://github.com/Adrianmjim/TMI.git`
+* Descargar el APK de la aplicación en el siguiente [enlace](https://drive.google.com/file/d/1y2bXYIk0GPsdDqV5BaMSdeveEeCRtzdC/view).
 
 
 
