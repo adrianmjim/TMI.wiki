@@ -4,6 +4,23 @@ A continuación se explicará la arquitectura, el diseño y funcionamiento de la
 
 
 # Arquitectura
+En este apartado se listan las tecnologías utilizadas en la aplicación.  
+  
+Emotion app está desarrollada en el lenguaje nativo de Android (Java) y su arquitectura se basa en el patrón Modelo–Vista–Modelo de Vista (_model–view–viewmodel_, MVVM por sus siglas en inglés). Adicional a este patrón se emplea el uso de LiveData, un componente de Android que facilita el manejo de los objetos y permite "observar" cualquier cambio que sufran los mismos sin crear dependencia entre ellos.
+  
+
+Para controlar los usuarios e incio de sesión utiliza Google SignIn, que permite un rápido y seguro sistema de registro con una cuenta de Google existente.
+  
+
+Para el manejo de los datos en tiempo real, utiliza RxJava y RxAndroid, ya que permite crear y actuar sobre los flujos de datos, simplificando la programación asíncrona, la creación de hilos y los problemas de concurrencia.
+
+Para el consumo de servicios utiliza RetroFit, un cliente REST para Android y Java. Permite hacer diferentes peticiones (GET, POST, PUT, PATCH, DELETE, HEAD) y descargar datos de manera sencilla. Una vez descargados utilizamos GSON para el parseo de los objetos a tratar en la aplicación.
+
+Para el uso de imagenes utiliza Glide, una librería para el manejo de imagenes que admite la obtención, decodificación y visualización de imágenes fijas de un video, imágenes y GIF animados.
+
+Para mostrar las diferentes gráficas se utiliza MPAndroidChart, una librería que permite crear y personalizar diferentes tipos de gráficas con las que se muestrán los resultados del análisis de imagenes.
+
+Por ultimo se utiliza un mecanismo llamado _Interceptors_, que permite monitorear, reescribir y reintentar llamadas en tiempo de ejecución.
 
 # Diseño
 
