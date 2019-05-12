@@ -22,6 +22,16 @@ Para mostrar las diferentes gráficas se utiliza MPAndroidChart, una librería q
 
 Por ultimo se utiliza un mecanismo llamado _Interceptors_, que permite monitorear, reescribir y reintentar llamadas en tiempo de ejecución.
 
-# Diseño
+# Diseño y Modelado
+En este apartado se listan las actividades, fragmentos y modelos utilizados en la aplicación. 
+ 
+ 1. **WelcomeActivity:** Actividad de inicio donde se muestra el login de la aplicación.
+ 2. **MainActivity:** Actividad principal de la aplicación que se divide en los siguientes fragmentos:
+    * **firstMainFragment:** En este fragmento se muestran los botones de obtener video y el tiempo entre cada frame.
+    * **loadDialogFragment:** En este fragmento se muestra la animación de carga de los resultados.
+    * **secondMainFragment:** En este fragmento se muestran los resultados del análisis.
+
+ 3. **mainViewModel:**  Modelo utilizado para el MainActivity y todos sus datos relacionados.
+4. **Model:** Modelo donde se encuentran todas las entidades, peticiones y computos realizados por la aplicación.
 
 # Funcionalidades
